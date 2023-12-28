@@ -1,6 +1,30 @@
 Welcome to the cs3060 wiki!
 
-Units:
+### Lecture Notes
+<!-- format:
+<details><summary>Week One</summary>
+
+| Day | Topics(s) | Applicable Reading |
+| --- | ----- | ----- |
+| [Mon](108) | Introduction, Syllabus | Page XXX |
+| [Wed](108) | -- | -- |
+| [Fri](108) | -- | -- |
+
+</details>
+-->
+
+<details><summary>Week One</summary>
+
+| Day | Topics(s) | Applicable Reading |
+| --- | ----- | ----- |
+| [Mon](108) | Introduction, Syllabus | Page XXX |
+| [Wed](108) | -- | -- |
+| [Fri](108) | -- | -- |
+
+</details>
+
+
+### Chapters
 
 1. [Introduction](1)
 2. Ruby
