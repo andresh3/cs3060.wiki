@@ -23,6 +23,13 @@ Welcome to the cs3060 wiki!
 
 </details>
 
+### Homework and DueDates (posted by week assigned)
+
+<details>
+	<summary>Week 1</summary>
+	- **Monday**: N/A
+</details>
+
 
 ### Chapters
 
