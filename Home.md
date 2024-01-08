@@ -4,33 +4,24 @@ Welcome to the cs3060 wiki!
 <!-- format:
 <details><summary>Week One</summary>
 
-| Day | Topics(s) | Applicable Reading |
-| --- | ----- | ----- |
-| [Mon](108) | Introduction, Syllabus | Page XXX |
-| [Wed](110) | -- | -- |
-| [Fri](112) | -- | -- |
+| Day | Topics(s) | Applicable Reading | Homework & Assignments |
+| --- | ----- | ----- | ---- |
+| [Mon](108) | Introduction, Syllabus | Page XXX | None |
+| [Wed](110) | -- | -- | -- |
+| [Fri](112) | -- | -- | -- |
 
 </details>
 -->
 
 <details><summary>Week One</summary>
 
-| Day | Topics(s) | Applicable Reading |
-| --- | ----- | ----- |
-| [Mon](108) | Introduction, Syllabus | Page XXX |
-| [Wed](108) | -- | -- |
-| [Fri](108) | -- | -- |
+| Day | Topics(s) | Applicable Reading | Homework & Assignments |
+| --- | ----- | ----- | ---- |
+| [Mon](108) | Introduction, Syllabus | Page XXX | None |
+| [Wed](108) | -- | -- | -- |
+| [Fri](108) | -- | -- |-- |
 
 </details>
-
-### Homework and DueDates (posted by week assigned)
-
-<details>
-	<summary>Week 1</summary>
-
-- **Monday** : N/A
-</details>
-
 
 ### Chapters
 
