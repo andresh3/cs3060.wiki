@@ -27,7 +27,7 @@ Welcome to the cs3060 wiki!
 
 <details>
 	<summary>Week 1</summary>
-	- **Monday**: N/A
+	- **Monday** : N/A
 </details>
 
 
