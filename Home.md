@@ -17,7 +17,7 @@ Welcome to the cs3060 wiki!
 
 | Day | Topics(s) | Applicable Reading | Homework & Assignments |
 | --- | ----- | ----- | ---- |
-| [Mon](108) | Introduction, Syllabus | Page XXX | [see here](108#home) |
+| [Mon](108) | Introduction, Syllabus | Page XXX | [see here](108#Homework) |
 | [Wed](108) | -- | -- | -- |
 | [Fri](108) | -- | -- |-- |
 
