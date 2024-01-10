@@ -1,12 +1,12 @@
 Welcome to the cs3060 wiki!
 
-### Lecture Notes
+### Lecture Notes + Homework
 <!-- format:
 <details><summary>Week One</summary>
 
 | Day | Topics(s) | Applicable Reading | Homework & Assignments |
 | --- | ----- | ----- | ---- |
-| [Mon](108) | Introduction, Syllabus | Page XXX | None |
+| [Mon](108) | Introduction, Syllabus | Page XXX | [see here](108#home) |
 | [Wed](110) | -- | -- | -- |
 | [Fri](112) | -- | -- | -- |
 
@@ -17,10 +17,8 @@ Welcome to the cs3060 wiki!
 
 | Day | Topics(s) | Applicable Reading | Homework & Assignments |
 | --- | ----- | ----- | ---- |
-| [Mon](108) | Introduction, Syllabus | Syllabus | HW 1 Assigned |
+| [Mon](108) | Introduction, Syllabus | Syllabus | [see here](108#Homework), HW 1a in canvas |
 | [Wed](110) | Dynamic vs Static Type | -- | -- |
-| [Fri](108) | -- | -- |-- |
-
 </details>
 
 ### Chapters
