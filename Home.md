@@ -1,6 +1,6 @@
 Welcome to the cs3060 wiki!
 
-### Lecture Notes
+### Lecture Notes + Homework
 <!-- format:
 <details><summary>Week One</summary>
 
