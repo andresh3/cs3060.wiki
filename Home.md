@@ -17,8 +17,8 @@ Welcome to the cs3060 wiki!
 
 | Day | Topics(s) | Applicable Reading | Homework & Assignments |
 | --- | ----- | ----- | ---- |
-| [Mon](108) | Introduction, Syllabus | Page XXX | None |
-| [Wed](108) | -- | -- | -- |
+| [Mon](108) | Introduction, Syllabus | Syllabus | HW 1 Assigned |
+| [Wed](110) | Dynamic vs Static Type | -- | -- |
 | [Fri](108) | -- | -- |-- |
 
 </details>
