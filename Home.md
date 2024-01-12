@@ -19,6 +19,7 @@ Welcome to the cs3060 wiki!
 | --- | ----- | ----- | ---- |
 | [Mon](108) | Introduction, Syllabus | Syllabus | [see here](108#Homework), HW 1a in canvas |
 | [Wed](110) | Dynamic vs Static Type | -- | -- |
+| [Fri](112) | ... | ... | ... |
 </details>
 
 ### Chapters
